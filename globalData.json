@@ -1,0 +1,389 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/docs",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "intro",
+              "path": "/docs/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Module1/ch01-ros2-architecture",
+              "path": "/docs/Module1/ch01-ros2-architecture",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Module1/ch02-nodes-topics-services",
+              "path": "/docs/Module1/ch02-nodes-topics-services",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Module1/ch03-python-agents-rclpy",
+              "path": "/docs/Module1/ch03-python-agents-rclpy",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Module1/ch04-urdf-for-humanoids",
+              "path": "/docs/Module1/ch04-urdf-for-humanoids",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Module1/intro",
+              "path": "/docs/Module1/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Module2/ch01-gazebo-physics-and-collisions",
+              "path": "/docs/Module2/ch01-gazebo-physics-and-collisions",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Module2/ch02-digital-twin-environment-design",
+              "path": "/docs/Module2/ch02-digital-twin-environment-design",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Module2/intro",
+              "path": "/docs/Module2/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Module3/Introduction-to-AI-Robot-Brain",
+              "path": "/docs/Module3/Introduction-to-AI-Robot-Brain",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Module3/Isaac-ROS-VSLAM-and-Nav2-Planning",
+              "path": "/docs/Module3/Isaac-ROS-VSLAM-and-Nav2-Planning",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Module3/Isaac-Sim-Simulation",
+              "path": "/docs/Module3/Isaac-Sim-Simulation",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Module4/ch01-voice-to-action",
+              "path": "/docs/Module4/ch01-voice-to-action",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Module4/ch02-llm-cognitive-planning",
+              "path": "/docs/Module4/ch02-llm-cognitive-planning",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Module4/ch03-vision-and-navigation",
+              "path": "/docs/Module4/ch03-vision-and-navigation",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Module4/ch04-capstone-autonomous-humanoid",
+              "path": "/docs/Module4/ch04-capstone-autonomous-humanoid",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Module4/intro",
+              "path": "/docs/Module4/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "specs/ai-robot-brain-isaac-004/checklists/specs-004-ai-robot-brain-isaac-checklists-requirements",
+              "path": "/docs/specs/ai-robot-brain-isaac-004/checklists/specs-004-ai-robot-brain-isaac-checklists-requirements"
+            },
+            {
+              "id": "specs/ai-robot-brain-isaac-004/specs-004-ai-robot-brain-isaac-plan",
+              "path": "/docs/specs/ai-robot-brain-isaac-004/specs-004-ai-robot-brain-isaac-plan"
+            },
+            {
+              "id": "specs/ai-robot-brain-isaac-004/specs-004-ai-robot-brain-isaac-spec",
+              "path": "/docs/specs/ai-robot-brain-isaac-004/specs-004-ai-robot-brain-isaac-spec"
+            },
+            {
+              "id": "specs/ai-robot-brain-isaac-004/specs-004-ai-robot-brain-isaac-tasks",
+              "path": "/docs/specs/ai-robot-brain-isaac-004/specs-004-ai-robot-brain-isaac-tasks"
+            },
+            {
+              "id": "specs/ai-robot-brain-isaac-006/checklists/specs-006-ai-robot-brain-isaac-checklists-requirements",
+              "path": "/docs/specs/ai-robot-brain-isaac-006/checklists/specs-006-ai-robot-brain-isaac-checklists-requirements"
+            },
+            {
+              "id": "specs/ai-robot-brain-isaac-006/contracts/specs-006-ai-robot-brain-isaac-contracts-content-structure",
+              "path": "/docs/specs/ai-robot-brain-isaac-006/contracts/specs-006-ai-robot-brain-isaac-contracts-content-structure"
+            },
+            {
+              "id": "specs/ai-robot-brain-isaac-006/specs-006-ai-robot-brain-isaac-data-model",
+              "path": "/docs/specs/ai-robot-brain-isaac-006/specs-006-ai-robot-brain-isaac-data-model"
+            },
+            {
+              "id": "specs/ai-robot-brain-isaac-006/specs-006-ai-robot-brain-isaac-plan",
+              "path": "/docs/specs/ai-robot-brain-isaac-006/specs-006-ai-robot-brain-isaac-plan"
+            },
+            {
+              "id": "specs/ai-robot-brain-isaac-006/specs-006-ai-robot-brain-isaac-quickstart",
+              "path": "/docs/specs/ai-robot-brain-isaac-006/specs-006-ai-robot-brain-isaac-quickstart"
+            },
+            {
+              "id": "specs/ai-robot-brain-isaac-006/specs-006-ai-robot-brain-isaac-research",
+              "path": "/docs/specs/ai-robot-brain-isaac-006/specs-006-ai-robot-brain-isaac-research"
+            },
+            {
+              "id": "specs/ai-robot-brain-isaac-006/specs-006-ai-robot-brain-isaac-spec",
+              "path": "/docs/specs/ai-robot-brain-isaac-006/specs-006-ai-robot-brain-isaac-spec"
+            },
+            {
+              "id": "specs/ai-robot-brain-isaac-006/specs-006-ai-robot-brain-isaac-tasks",
+              "path": "/docs/specs/ai-robot-brain-isaac-006/specs-006-ai-robot-brain-isaac-tasks"
+            },
+            {
+              "id": "specs/digital-twin-simulation-003/checklists/specs-003-digital-twin-simulation-checklists-requirements",
+              "path": "/docs/specs/digital-twin-simulation-003/checklists/specs-003-digital-twin-simulation-checklists-requirements"
+            },
+            {
+              "id": "specs/digital-twin-simulation-003/contracts/specs-003-digital-twin-simulation-contracts-content-structure",
+              "path": "/docs/specs/digital-twin-simulation-003/contracts/specs-003-digital-twin-simulation-contracts-content-structure"
+            },
+            {
+              "id": "specs/digital-twin-simulation-003/specs-003-digital-twin-simulation-content-plan",
+              "path": "/docs/specs/digital-twin-simulation-003/specs-003-digital-twin-simulation-content-plan"
+            },
+            {
+              "id": "specs/digital-twin-simulation-003/specs-003-digital-twin-simulation-data-model",
+              "path": "/docs/specs/digital-twin-simulation-003/specs-003-digital-twin-simulation-data-model"
+            },
+            {
+              "id": "specs/digital-twin-simulation-003/specs-003-digital-twin-simulation-plan",
+              "path": "/docs/specs/digital-twin-simulation-003/specs-003-digital-twin-simulation-plan"
+            },
+            {
+              "id": "specs/digital-twin-simulation-003/specs-003-digital-twin-simulation-quickstart",
+              "path": "/docs/specs/digital-twin-simulation-003/specs-003-digital-twin-simulation-quickstart"
+            },
+            {
+              "id": "specs/digital-twin-simulation-003/specs-003-digital-twin-simulation-research",
+              "path": "/docs/specs/digital-twin-simulation-003/specs-003-digital-twin-simulation-research"
+            },
+            {
+              "id": "specs/digital-twin-simulation-003/specs-003-digital-twin-simulation-spec",
+              "path": "/docs/specs/digital-twin-simulation-003/specs-003-digital-twin-simulation-spec"
+            },
+            {
+              "id": "specs/digital-twin-simulation-003/specs-003-digital-twin-simulation-tasks",
+              "path": "/docs/specs/digital-twin-simulation-003/specs-003-digital-twin-simulation-tasks"
+            },
+            {
+              "id": "specs/ros2-nervous-system-001/checklists/specs-ros2-nervous-system-001-checklists-requirements",
+              "path": "/docs/specs/ros2-nervous-system-001/checklists/specs-ros2-nervous-system-001-checklists-requirements"
+            },
+            {
+              "id": "specs/ros2-nervous-system-001/contracts/specs-001-ros2-nervous-system-contracts-ros2-interfaces",
+              "path": "/docs/specs/ros2-nervous-system-001/contracts/specs-001-ros2-nervous-system-contracts-ros2-interfaces"
+            },
+            {
+              "id": "specs/ros2-nervous-system-001/specs-001-ros2-nervous-system-data-model",
+              "path": "/docs/specs/ros2-nervous-system-001/specs-001-ros2-nervous-system-data-model"
+            },
+            {
+              "id": "specs/ros2-nervous-system-001/specs-001-ros2-nervous-system-quickstart",
+              "path": "/docs/specs/ros2-nervous-system-001/specs-001-ros2-nervous-system-quickstart"
+            },
+            {
+              "id": "specs/ros2-nervous-system-001/specs-001-ros2-nervous-system-research",
+              "path": "/docs/specs/ros2-nervous-system-001/specs-001-ros2-nervous-system-research"
+            },
+            {
+              "id": "specs/ros2-nervous-system-001/specs-ros2-nervous-system-001-plan",
+              "path": "/docs/specs/ros2-nervous-system-001/specs-ros2-nervous-system-001-plan"
+            },
+            {
+              "id": "specs/ros2-nervous-system-001/specs-ros2-nervous-system-001-spec",
+              "path": "/docs/specs/ros2-nervous-system-001/specs-ros2-nervous-system-001-spec"
+            },
+            {
+              "id": "specs/ros2-nervous-system-001/specs-ros2-nervous-system-001-tasks",
+              "path": "/docs/specs/ros2-nervous-system-001/specs-ros2-nervous-system-001-tasks"
+            },
+            {
+              "id": "specs/ros2-nervous-system-008/checklists/specs-008-ros2-nervous-system-checklists-requirements",
+              "path": "/docs/specs/ros2-nervous-system-008/checklists/specs-008-ros2-nervous-system-checklists-requirements"
+            },
+            {
+              "id": "specs/ros2-nervous-system-008/research/specs-008-ros2-nervous-system-research-nodes_topics_services_sources",
+              "path": "/docs/specs/ros2-nervous-system-008/research/specs-008-ros2-nervous-system-research-nodes_topics_services_sources"
+            },
+            {
+              "id": "specs/ros2-nervous-system-008/research/specs-008-ros2-nervous-system-research-rclpy_sources",
+              "path": "/docs/specs/ros2-nervous-system-008/research/specs-008-ros2-nervous-system-research-rclpy_sources"
+            },
+            {
+              "id": "specs/ros2-nervous-system-008/research/specs-008-ros2-nervous-system-research-ros2_keypoints",
+              "path": "/docs/specs/ros2-nervous-system-008/research/specs-008-ros2-nervous-system-research-ros2_keypoints"
+            },
+            {
+              "id": "specs/ros2-nervous-system-008/research/specs-008-ros2-nervous-system-research-ros2_sources",
+              "path": "/docs/specs/ros2-nervous-system-008/research/specs-008-ros2-nervous-system-research-ros2_sources"
+            },
+            {
+              "id": "specs/ros2-nervous-system-008/research/specs-008-ros2-nervous-system-research-urdf_sources",
+              "path": "/docs/specs/ros2-nervous-system-008/research/specs-008-ros2-nervous-system-research-urdf_sources"
+            },
+            {
+              "id": "specs/ros2-nervous-system-008/specs-008-ros2-nervous-system-data-model",
+              "path": "/docs/specs/ros2-nervous-system-008/specs-008-ros2-nervous-system-data-model"
+            },
+            {
+              "id": "specs/ros2-nervous-system-008/specs-008-ros2-nervous-system-plan",
+              "path": "/docs/specs/ros2-nervous-system-008/specs-008-ros2-nervous-system-plan"
+            },
+            {
+              "id": "specs/ros2-nervous-system-008/specs-008-ros2-nervous-system-quickstart",
+              "path": "/docs/specs/ros2-nervous-system-008/specs-008-ros2-nervous-system-quickstart"
+            },
+            {
+              "id": "specs/ros2-nervous-system-008/specs-008-ros2-nervous-system-research",
+              "path": "/docs/specs/ros2-nervous-system-008/specs-008-ros2-nervous-system-research"
+            },
+            {
+              "id": "specs/ros2-nervous-system-008/specs-008-ros2-nervous-system-spec",
+              "path": "/docs/specs/ros2-nervous-system-008/specs-008-ros2-nervous-system-spec"
+            },
+            {
+              "id": "specs/ros2-nervous-system-008/specs-008-ros2-nervous-system-tasks",
+              "path": "/docs/specs/ros2-nervous-system-008/specs-008-ros2-nervous-system-tasks"
+            },
+            {
+              "id": "specs/test-001/specs-test-001-spec",
+              "path": "/docs/specs/test-001/specs-test-001-spec"
+            },
+            {
+              "id": "specs/test-002/specs-002-test-plan",
+              "path": "/docs/specs/test-002/specs-002-test-plan"
+            },
+            {
+              "id": "specs/test-002/specs-002-test-spec",
+              "path": "/docs/specs/test-002/specs-002-test-spec"
+            },
+            {
+              "id": "specs/vla-module-005/checklists/specs-005-vla-module-checklists-requirements",
+              "path": "/docs/specs/vla-module-005/checklists/specs-005-vla-module-checklists-requirements"
+            },
+            {
+              "id": "specs/vla-module-005/contracts/specs-005-vla-module-contracts-content-structure",
+              "path": "/docs/specs/vla-module-005/contracts/specs-005-vla-module-contracts-content-structure"
+            },
+            {
+              "id": "specs/vla-module-005/specs-005-vla-module-data-model",
+              "path": "/docs/specs/vla-module-005/specs-005-vla-module-data-model"
+            },
+            {
+              "id": "specs/vla-module-005/specs-005-vla-module-plan",
+              "path": "/docs/specs/vla-module-005/specs-005-vla-module-plan"
+            },
+            {
+              "id": "specs/vla-module-005/specs-005-vla-module-quickstart",
+              "path": "/docs/specs/vla-module-005/specs-005-vla-module-quickstart"
+            },
+            {
+              "id": "specs/vla-module-005/specs-005-vla-module-research",
+              "path": "/docs/specs/vla-module-005/specs-005-vla-module-research"
+            },
+            {
+              "id": "specs/vla-module-005/specs-005-vla-module-spec",
+              "path": "/docs/specs/vla-module-005/specs-005-vla-module-spec"
+            },
+            {
+              "id": "specs/vla-module-005/specs-005-vla-module-tasks",
+              "path": "/docs/specs/vla-module-005/specs-005-vla-module-tasks"
+            },
+            {
+              "id": "specs/vla-module-007/checklists/specs-007-vla-module-checklists-requirements",
+              "path": "/docs/specs/vla-module-007/checklists/specs-007-vla-module-checklists-requirements"
+            },
+            {
+              "id": "specs/vla-module-007/specs-007-vla-module-data-model",
+              "path": "/docs/specs/vla-module-007/specs-007-vla-module-data-model"
+            },
+            {
+              "id": "specs/vla-module-007/specs-007-vla-module-plan",
+              "path": "/docs/specs/vla-module-007/specs-007-vla-module-plan"
+            },
+            {
+              "id": "specs/vla-module-007/specs-007-vla-module-quickstart",
+              "path": "/docs/specs/vla-module-007/specs-007-vla-module-quickstart"
+            },
+            {
+              "id": "specs/vla-module-007/specs-007-vla-module-research",
+              "path": "/docs/specs/vla-module-007/specs-007-vla-module-research"
+            },
+            {
+              "id": "specs/vla-module-007/specs-007-vla-module-spec",
+              "path": "/docs/specs/vla-module-007/specs-007-vla-module-spec"
+            },
+            {
+              "id": "specs/vla-module-007/specs-007-vla-module-tasks",
+              "path": "/docs/specs/vla-module-007/specs-007-vla-module-tasks"
+            },
+            {
+              "id": "tutorial-basics/congratulations",
+              "path": "/docs/tutorial-basics/congratulations",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "tutorial-basics/create-a-blog-post",
+              "path": "/docs/tutorial-basics/create-a-blog-post",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "tutorial-basics/create-a-document",
+              "path": "/docs/tutorial-basics/create-a-document",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "tutorial-basics/create-a-page",
+              "path": "/docs/tutorial-basics/create-a-page",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "tutorial-basics/deploy-your-site",
+              "path": "/docs/tutorial-basics/deploy-your-site",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "tutorial-basics/markdown-features",
+              "path": "/docs/tutorial-basics/markdown-features",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "tutorial-extras/manage-docs-versions",
+              "path": "/docs/tutorial-extras/manage-docs-versions",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "tutorial-extras/translate-your-site",
+              "path": "/docs/tutorial-extras/translate-your-site",
+              "sidebar": "tutorialSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/docs/intro",
+                "label": "intro"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}
