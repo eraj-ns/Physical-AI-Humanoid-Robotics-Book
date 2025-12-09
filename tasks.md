@@ -1,85 +1,113 @@
 ---
-id: specs-006-ai-robot-brain-isaac-tasks
+id: specs-007-vla-module-tasks
 ---
-# Tasks: Module 3: The AI-Robot Brain (NVIDIA Isaac™)
+# Tasks: Vision-Language-Action (VLA) Module
 
-**Input**: Design documents from `specs/006-ai-robot-brain-isaac/`
-**Prerequisites**: plan.md, spec.md
+**Input**: Design documents from `/specs/007-vla-module/`
+**Prerequisites**: plan.md (required), spec.md (required for user stories), research.md, data-model.md, quickstart.md
+
+**Tests**: Tests in this context are manual review and build checks.
+
+**Organization**: Tasks are grouped by user story (chapter) to enable independent content creation and review.
 
 ## Format: `[ID] [P?] [Story] Description`
 
 - **[P]**: Can run in parallel (different files, no dependencies)
-- **[Story]**: Which user story this task belongs to (e.g., US1, US2, US3, US4)
+- **[Story]**: Which user story this task belongs to (e.g., US1, US2, US3)
 - Include exact file paths in descriptions
 
-## Phase 1: Setup
+## Path Conventions
 
-**Purpose**: Create the basic directory structure for the new module.
+- All paths are relative to the repository root.
 
-- [X] T001 Create the directory for the module content in `Book/docs/Module3/`.
-- [X] T002 [P] Create the asset directory for images and other media in `Book/docs/Module3/assets/`.
+## Phase 1: Setup (Shared Infrastructure)
+
+**Purpose**: Create the directory structure for the new module.
+
+- [x] T001 Create directory `Book/docs/Module4`.
+- [x] T002 Create an empty `_category_.json` file in `Book/docs/Module4` to define the module's sidebar label.
+- [x] T003 Create placeholder file `Book/docs/Module4/intro.md`.
 
 ---
 
 ## Phase 2: Foundational (Blocking Prerequisites)
 
-**Purpose**: Integrate the module into the Docusaurus site structure.
+**Purpose**: Integrate the new module into the Docusaurus site.
 
-- [X] T003 Update the sidebar configuration in `Book/sidebars.js` to include entries for all chapters of Module 3.
+**⚠️ CRITICAL**: No chapter writing can begin until this phase is complete.
 
-**Checkpoint**: Foundation ready - Chapters can now be written and will appear in the site navigation.
+- [x] T004 Update `Book/sidebars.js` to include `Module4`.
+- [x] T005 Run `npm run build` in `Book/` to ensure the site builds with the new module structure.
+
+**Checkpoint**: Foundation ready - chapter writing can now begin.
 
 ---
 
-## Phase 3: User Story 1 - Introduction to the AI-Robot Brain (Priority: P1) 🎯 MVP
+## Phase 3: User Story 1 - Voice-to-Action (Priority: P1) 🎯 MVP
 
-**Goal**: Create the introductory chapter explaining the AI-Robot Brain concept.
+**Goal**: Write the chapter on Voice-to-Action (Whisper).
 
-**Independent Test**: The "Introduction to AI-Robot Brain" chapter should be readable and provide a clear overview of the module's topics.
+**Independent Test**: The content for this chapter can be reviewed and the site can be built to see the rendered chapter.
 
 ### Implementation for User Story 1
 
-- [X] T004 [US1] Write the content for the "Introduction to AI-Robot Brain" in `Book/docs/Module3/01-Introduction-to-AI-Robot-Brain.md`.
+- [x] T006 [P] [US1] Create file `Book/docs/Module4/ch01-voice-to-action.md`.
+- [x] T007 [US1] Draft content for Chapter 1, "Voice-to-Action (Whisper)", covering speech-to-text with Whisper and ROS 2 integration.
+- [ ] T008 [US1] Review and approve Chapter 1 content for technical accuracy and readability.
 
-**Checkpoint**: User Story 1 is complete. The first chapter is written.
+**Checkpoint**: At this point, Chapter 1 should be complete and independently readable.
 
 ---
 
-## Phase 4: User Story 2 - Simulating a Humanoid Robot (Priority: P2)
+## Phase 4: User Story 2 - LLM-based Task Planning (Priority: P2)
 
-**Goal**: Create the chapter on using Isaac Sim for simulation and synthetic data generation.
+**Goal**: Write the chapter on LLM Cognitive Planning.
 
-**Independent Test**: The "Isaac Sim" chapter should provide clear, actionable steps for setting up and running a basic simulation.
+**Independent Test**: The content for this chapter can be reviewed and the site can be built to see the rendered chapter.
 
 ### Implementation for User Story 2
 
-- [X] T005 [US2] Write the content for "Isaac Sim: Simulation & Synthetic Data" in `Book/docs/Module3/02-Isaac-Sim-Simulation.md`. Include code blocks and references to assets.
+- [x] T009 [P] [US2] Create file `Book/docs/Module4/ch02-llm-cognitive-planning.md`.
+- [x] T010 [US2] Draft content for Chapter 2, "LLM Cognitive Planning (ROS 2)", covering the use of LLMs for task planning.
+- [ ] T011 [US2] Review and approve Chapter 2 content.
 
-**Checkpoint**: User Story 2 is complete.
-
----
-
-## Phase 5: User Stories 3 & 4 - VSLAM and Path Planning (Priority: P2)
-
-**Goal**: Create the chapter covering Isaac ROS for VSLAM and Nav2 for path planning.
-
-**Independent Test**: The chapter should explain both VSLAM and Nav2 concepts clearly, with examples.
-
-### Implementation for User Stories 3 & 4
-
-- [X] T006 [US3] [US4] Write the content for "Isaac ROS: VSLAM & Hardware Acceleration" and "Nav2: Path Planning & Humanoid Locomotion" in `Book/docs/Module3/03-Isaac-ROS-VSLAM-and-Nav2-Planning.md`.
-
-**Checkpoint**: User Stories 3 & 4 are complete.
+**Checkpoint**: At this point, Chapters 1 and 2 should be complete.
 
 ---
 
-## Phase 6: Polish & Cross-Cutting Concerns
+## Phase 5: User Story 3 - Vision & Navigation (Priority: P3)
 
-**Purpose**: Final review and validation of the entire module.
+**Goal**: Write the chapter on Vision & Navigation.
 
-- [X] T007 [P] Review all chapters for APA citation style and add a "References" section to each.
-- [X] T008 Run the Docusaurus build command (`npm run build` in the `Book` directory) to ensure there are no broken links or build errors.
-- [X] T009 Validate the content against the `quickstart.md` guide.
+**Independent Test**: The content for this chapter can be reviewed and the site can be built to see the rendered chapter.
+
+### Implementation for User Story 3
+
+- [x] T012 [P] [US3] Create file `Book/docs/Module4/ch03-vision-and-navigation.md`.
+- [x] T013 [US3] Draft content for Chapter 3, "Vision & Navigation", covering computer vision and navigation in ROS.
+- [ ] T014 [US3] Review and approve Chapter 3 content.
+
+**Checkpoint**: All three chapters should now be independently functional.
+
+---
+
+## Phase 6: Capstone Project
+
+**Purpose**: Write the capstone project chapter.
+
+- [x] T015 [P] Create file `Book/docs/Module4/ch04-capstone-autonomous-humanoid.md`.
+- [x] T016 Draft content for the capstone project, "The Autonomous Humanoid".
+- [ ] T017 Review and approve the capstone project content.
+
+---
+
+## Phase 7: Polish & Cross-Cutting Concerns
+
+**Purpose**: Final improvements and validation.
+
+- [ ] T018 [P] Perform a final review of all Module 4 content for consistency, clarity, and technical accuracy.
+- [x] T019 Run `npm run build` in `Book/` to ensure the final site builds without errors.
+- [x] T020 Commit all Module 4 files to the repository.
 
 ---
 
@@ -90,16 +118,26 @@ id: specs-006-ai-robot-brain-isaac-tasks
 - **Setup (Phase 1)**: Can start immediately.
 - **Foundational (Phase 2)**: Depends on Setup completion.
 - **User Stories (Phases 3-5)**: Depend on Foundational phase completion.
-- **Polish (Phase 6)**: Depends on all user stories being complete.
+- **Capstone (Phase 6)**: Depends on User Stories completion.
+- **Polish (Phase 7)**: Depends on all other phases being complete.
 
 ### User Story Dependencies
 
-- All user stories are largely independent from a writing perspective and can be worked on in parallel after the Foundational phase is complete.
+- The user stories (chapters) are best written in order (US1 → US2 → US3) as they build on each other, but can be drafted in parallel.
+
+### Parallel Opportunities
+
+- Chapter drafting (T007, T010, T013, T016) can happen in parallel after the file creation tasks.
 
 ---
 
 ## Implementation Strategy
 
-1.  **Complete Setup & Foundational**: Create the directories and update the sidebar.
-2.  **Write Chapters**: Write the content for each chapter. This can be done in parallel.
-3.  **Polish**: Once all content is written, perform the final review and validation steps.
+### Incremental Delivery
+
+1.  Complete Setup + Foundational → Module structure is in place.
+2.  Add User Story 1 (Chapter 1) → First chapter is available.
+3.  Add User Story 2 (Chapter 2) → Second chapter is available.
+4.  Add User Story 3 (Chapter 3) → Third chapter is available.
+5.  Add Capstone Project → Module is complete.
+6.  Each chapter adds value and can be reviewed independently.

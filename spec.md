@@ -1,101 +1,91 @@
 ---
-id: specs-003-digital-twin-simulation-spec
+id: specs-007-vla-module-spec
 ---
-# Feature Specification: Physical AI & Humanoid Robotics Module 2: The Digital Twin (Gazebo & Unity)
+# Feature Specification: Vision-Language-Action (VLA) Module
 
-**Feature Branch**: `003-digital-twin-simulation`  
-**Created**: December 7, 2025  
+**Feature Branch**: `007-vla-module`  
+**Created**: 2025-12-08  
 **Status**: Draft  
-**Input**: User description: "Project: Physical AI & Humanoid Robotics Module: 2 — The Digital Twin (Gazebo & Unity) Audience: Robotics & AI students Focus: Physics simulation, environment modeling, sensor simulation Chapters (3–4): 1. Gazebo Physics & Collisions 2. Digital Twin Environment Design 3. Unity Visualization & HRI 4. Sensor Simulation (LiDAR, Depth, IMU) Success criteria: - Explains Gazebo physics, gravity, collisions - Builds a working digital twin environment - Simulates LiDAR, depth camera, and IMU - All claims cited Constraints: - 3,500–5,000 words total - Markdown, APA - ROS 2 Humble | Ubuntu 22.04 - Sources: Docs, IEEE, arXiv, NVIDIA (≤10 years) Not building: - Real hardware deployment - RL training - Vendor comparisons Timeline: 10–14 days"
+**Input**: User description: "Vision-Language-Action (VLA) Module Audience: AI & robotics students Focus: Voice + Vision + LLM + ROS 2 for autonomous humanoids Chapters: 1) Voice-to-Action (Whisper) 2) LLM Cognitive Planning (ROS 2) 3) Vision & Navigation 4) Capstone: Autonomous Humanoid Success: - End-to-end VLA pipeline - NL → ROS 2 actions - 3+ use cases - Working simulated capstone Constraints: - 2500–4000 words - Markdown - 2 weeks Not building: - Hardware, firmware - Ethics, products, cloud"
 
 ## User Scenarios & Testing *(mandatory)*
 
-### User Story 1 - Understanding Gazebo Physics (Priority: P1)
+### User Story 1 - Voice-to-Action Command (Priority: P1)
 
-Robotics and AI students can learn about Gazebo physics, gravity, and collision mechanics.
+As an AI & robotics student, I want to issue a natural language voice command to a simulated humanoid robot and see it perform the requested action, so that I can understand the fundamentals of a voice-to-action pipeline.
 
-**Why this priority**: Fundamental understanding of simulation mechanics is crucial for building effective digital twins.
+**Why this priority**: This is the primary interaction and demonstrates the core value of the VLA module.
 
-**Independent Test**: Can be fully tested by reviewing the chapter and assessing a student's comprehension through quizzes or conceptual questions.
+**Independent Test**: Can be fully tested by a student issuing a voice command like "pick up the cube" and verifying that the simulated robot executes the corresponding action in the ROS 2 environment.
 
 **Acceptance Scenarios**:
 
-1.  **Given** a student is reviewing the module, **When** they read the Gazebo Physics & Collisions chapter, **Then** they understand the concepts of physics, gravity, and collisions within Gazebo.
-2.  **Given** a student is reviewing the module, **When** they complete the chapter, **Then** they can identify the parameters that influence physics and collisions in a Gazebo simulation.
+1. **Given** a running ROS 2 simulation with a humanoid robot, **When** the student says "robot, move forward", **Then** the robot model in the simulation moves forward.
+2. **Given** a running ROS 2 simulation with a humanoid robot, **When** the student issues a voice command that is not understood, **Then** the system provides feedback that the command was not recognized.
 
 ---
 
-### User Story 2 - Designing a Digital Twin Environment (Priority: P1)
+### User Story 2 - LLM-based Task Planning (Priority: P2)
 
-Students can design and build a functional digital twin environment.
+As an AI & robotics student, I want the system to use a Large Language Model (LLM) to break down a complex voice command into a sequence of executable ROS 2 actions, so that I can learn about cognitive planning for robots.
 
-**Why this priority**: Building a digital twin is the core practical objective of this module.
+**Why this priority**: This demonstrates the "brains" of the operation and a key part of the learning module.
 
-**Independent Test**: Can be fully tested by having students create a simple digital twin environment and verifying its correct behavior in Gazebo.
+**Independent Test**: Can be tested by providing a multi-step command and observing the logs or system output to see the generated plan and the robot executing the sequence of actions.
 
 **Acceptance Scenarios**:
 
-1.  **Given** a student has completed the Digital Twin Environment Design chapter, **When** they follow the provided guidelines, **Then** they can create a simple digital twin environment in Gazebo.
-2.  **Given** a student has created a digital twin environment, **When** they apply the learned principles, **Then** the environment behaves as expected in the simulation.
+1. **Given** a running simulation, **When** a student says "go to the kitchen and get the apple", **Then** the system logs a plan like ["navigate to kitchen", "find apple", "pick up apple"] and the robot begins executing the first step.
+2. **Given** a running simulation, **When** a student gives an impossible command like "fly to the moon", **Then** the system responds that the action cannot be performed.
 
 ---
 
-### User Story 3 - Visualizing with Unity and HRI (Priority: P2)
+### User Story 3 - Vision-based Navigation (Priority: P3)
 
-Students can visualize the digital twin in Unity and understand Human-Robot Interaction (HRI) concepts.
+As an AI & robotics student, I want to see the robot use its simulated vision sensors to navigate its environment and locate objects, so that I can understand the principles of robot perception and navigation.
 
-**Why this priority**: Visualization enhances understanding and HRI is relevant for advanced robotics applications, but not strictly required for a basic digital twin.
+**Why this priority**: This covers the vision and navigation aspect of the VLA model, a critical component for mobile robots.
 
-**Independent Test**: Can be fully tested by demonstrating a Gazebo-Unity integration and verifying a student's ability to describe HRI fundamentals.
+**Independent Test**: Can be tested by placing an object in the simulated environment and commanding the robot to find it. The robot should navigate the environment, avoiding obstacles, and stop when the object is in view.
 
 **Acceptance Scenarios**:
 
-1.  **Given** a student has reviewed the Unity Visualization & HRI chapter, **When** they integrate a Gazebo digital twin with Unity, **Then** they can visualize the simulated robot in a Unity environment.
-2.  **Given** a student is exploring HRI concepts, **When** they review the relevant sections, **Then** they can explain basic HRI principles in the context of digital twins.
+1. **Given** a simulated environment with obstacles, **When** the student commands the robot to navigate to a location, **Then** the robot moves towards the location while avoiding collisions.
+2. **Given** a simulated environment with a specific object, **When** the student commands the robot to find the object, **Then** the robot explores the environment until the object is within its simulated camera's field of view.
 
 ---
-
-### User Story 4 - Simulating Sensors (Priority: P1)
-
-Students can simulate various sensors (LiDAR, Depth, IMU) within the digital twin.
-
-**Why this priority**: Sensor simulation is critical for realistic digital twin functionality and perception system development.
-
-**Independent Test**: Can be fully tested by having students configure and demonstrate the output of simulated sensors (LiDAR, Depth Camera, IMU) in their digital twin.
-
-**Acceptance Scenarios**:
-
-1.  **Given** a student is following the Sensor Simulation chapter, **When** they configure a LiDAR sensor in their digital twin, **Then** the LiDAR sensor accurately simulates distance measurements.
-2.  **Given** a student is configuring a depth camera, **When** they apply the provided instructions, **Then** the depth camera generates realistic depth data.
-3.  **Given** a student is integrating an IMU, **When** they set up the sensor, **Then** the IMU provides simulated orientation and acceleration data.
 
 ### Edge Cases
 
-- What happens if the physics parameters are incorrectly configured, leading to unstable or unrealistic simulations?
-- How does the system handle very complex environments or a high number of simulated robots in terms of simulation performance and visualization frame rates?
-- What happens if simulated sensor data is noisy, incomplete, or corrupted, and how should a robotic system interpret it?
+- What happens when background noise interferes with the voice command?
+- How does the system handle ambiguous commands that could be interpreted in multiple ways?
+- What happens if the robot's path is completely blocked?
+- How does the system respond if the LLM generates a plan with invalid or unsafe actions?
 
 ## Requirements *(mandatory)*
 
 ### Functional Requirements
 
-- **FR-001**: The module MUST explain the core principles of Gazebo physics, including gravity, friction, and collision detection.
-- **FR-002**: The module MUST provide instructions and examples for designing and modeling a digital twin environment within Gazebo, including asset creation and integration.
-- **FR-003**: The module MUST cover methods for visualizing the Gazebo simulation in Unity and introduce basic Human-Robot Interaction (HRI) concepts relevant to digital twins.
-- **FR-004**: The module MUST detail the simulation of common robotic sensors, specifically LiDAR, depth cameras, and Inertial Measurement Units (IMU), providing configuration examples.
-- **FR-005**: All technical claims and concepts presented in the module MUST be appropriately cited from reliable academic and industry sources.
-- **FR-006**: The content MUST adhere to a total word count between 3,500 and 5,000 words.
-- **FR-007**: The module MUST be formatted using Markdown for easy readability and conversion.
-- **FR-008**: The module MUST follow APA citation style for all references.
-- **FR-009**: All examples, code snippets, and instructions MUST be compatible with ROS 2 Humble running on Ubuntu 22.04.
-- **FR-010**: The module MUST primarily use sources published within the last 10 years from reputable platforms such as official documentation, IEEE, arXiv, and NVIDIA.
+- **FR-001**: System MUST accept natural language voice commands from the user.
+- **FR-002**: System MUST transcribe voice commands into text using a speech-to-text engine (like Whisper).
+- **FR-003**: System MUST use an LLM to process the transcribed text and generate a sequence of actions.
+- **FR-004**: System MUST translate the generated actions into valid ROS 2 commands.
+- **FR-005**: The simulated robot MUST execute the ROS 2 commands in the simulation environment.
+- **FR-006**: The robot MUST use simulated camera data for navigation and object detection.
+- **FR-007**: The system MUST provide at least three distinct use-case examples demonstrating the VLA pipeline.
+- **FR-008**: The module MUST include a final capstone project where students integrate all components to achieve a complex task with a simulated autonomous humanoid.
+
+### Assumptions
+
+- A stable humanoid robot simulation environment compatible with ROS 2 is available.
+- The Whisper model for speech-to-text is available and can be integrated.
+- An LLM with an API for generating task plans is available.
 
 ## Success Criteria *(mandatory)*
 
 ### Measurable Outcomes
 
-- **SC-001**: Students can articulate the fundamental concepts of Gazebo physics (gravity, collisions, friction) and their impact on simulation realism after completing the relevant chapter.
-- **SC-002**: Students can successfully build and run a basic digital twin environment in Gazebo based on the module's instructions, demonstrating understanding of environment modeling.
-- **SC-003**: Students can configure and obtain meaningful data from at least one of each specified sensor type (LiDAR, Depth Camera, IMU) in their digital twin simulation.
-- **SC-004**: The module receives an average student satisfaction rating of 4.0/5.0 or higher regarding its clarity, practical examples, and effectiveness in teaching the specified topics.
-- **SC-005**: The module adheres to all specified constraints regarding word count (3,500-5,000 words), formatting (Markdown), citation style (APA), and technical compatibility (ROS 2 Humble | Ubuntu 22.04).
+- **SC-001**: The end-to-end VLA pipeline can successfully execute a spoken command in the simulation with a success rate of 80% for a predefined set of test commands.
+- **SC-002**: 90% of AI & robotics students following the module can successfully complete the capstone project.
+- **SC-003**: The system can process a voice command, generate a plan, and initiate the first action in the simulation within 5 seconds.
+- **SC-004**: The final content for the module, including all chapters and the capstone project, is between 2500 and 4000 words.

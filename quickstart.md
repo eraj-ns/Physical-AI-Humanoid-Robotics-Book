@@ -1,70 +1,39 @@
 ---
-id: specs-003-digital-twin-simulation-quickstart
+id: specs-007-vla-module-quickstart
 ---
-# Quickstart: Building and Previewing the Textbook
+# Quickstart: VLA Module Contribution Workflow
 
-This guide provides instructions on how to set up the Docusaurus project, build it, and preview the textbook locally.
+This guide provides a quickstart for contributing to the Vision-Language-Action (VLA) module.
 
-## 1. Prerequisites
+## 1. Local Development Environment
 
-- [Node.js](https://nodejs.org/en/) (version 16.14 or later)
-- [Yarn](https://yarnpkg.com/) (optional, but recommended)
+1.  **Prerequisites**: Ensure you have Node.js (v20.0 or higher) and npm installed.
+2.  **Clone the repository**: `git clone <repository-url>`
+3.  **Navigate to the Book directory**: `cd Book_Write/Book`
+4.  **Install dependencies**: `npm install`
 
-## 2. Project Setup
+## 2. Writing and Editing Content
 
-1.  **Clone the repository**:
-    ```bash
-    git clone <repository-url>
-    cd <repository-name>
-    ```
+1.  **Locate the files**: The Markdown files for Module 4 are located in `Book/docs/Module4/`.
+2.  **Create new chapters**: Create new `.md` files in the appropriate directory.
+3.  **Follow the structure**: Adhere to the Markdown structure defined in `specs/007-vla-module/research.md`.
+4.  **Start the development server**: Run `npm start` in the `Book/` directory to see a live preview of your changes at `http://localhost:3000`.
 
-2.  **Install dependencies**:
-    ```bash
-    npm install
-    # or
-    yarn install
-    ```
+## 3. Building and Testing
 
-## 3. Local Development
+1.  **Run the build command**: Before committing your changes, run `npm run build` in the `Book/` directory.
+2.  **Verify the build**: This command will build the static site into the `Book/build` directory. Ensure that the build process completes without errors.
 
-To start a local development server and preview the textbook in your browser:
+## 4. Publishing
 
-```bash
-npm run start
-# or
-yarn start
-```
+1.  **Commit and push**: Commit your changes to the feature branch and push to the remote repository.
+2.  **Create a Pull Request**: Create a pull request to merge the feature branch into `main`.
+3.  **Automated Deployment**: Upon merging, a GitHub Actions workflow will automatically deploy the changes to GitHub Pages.
 
-This command will start a local development server and open up a browser window. Most changes are reflected live without having to restart the server. The default URL is `http://localhost:3000`.
+## 5. QA Checklist
 
-## 4. Building the Site
-
-To generate a static build of the textbook:
-
-```bash
-npm run build
-# or
-yarn build
-```
-
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
-
-## 5. Serving the Build Locally
-
-To preview the production build locally:
-
-```bash
-npm run serve
-# or
-yarn serve
-```
-
-This command will serve the content of the `build` directory locally. The default URL is `http://localhost:3000`.
-
-## 6. Project Structure Overview
-
-- `/docs`: Contains the Markdown files for the textbook chapters.
-- `/src`: Contains custom React components and styling.
-- `/static`: Contains static assets like images.
-- `docusaurus.config.js`: The main configuration file for the Docusaurus site.
-- `sidebars.js`: Defines the navigation structure of the textbook.
+- [ ] All content is technically accurate for ROS 2, Gazebo, and NVIDIA Isaac Sim.
+- [ ] All code examples are runnable and tested.
+- [ ] The Docusaurus site builds successfully without any errors.
+- [ ] The formatting is clean, readable, and consistent with the rest of the book.
+- [ ] All chapters are complete and meet the requirements of the spec.
